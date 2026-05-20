@@ -52,14 +52,15 @@
 
 body {
   margin: 0;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a0a3e 50%, #0f0f23 100%) !important;
+  min-height: 100vh;
 }
 
 #root {
-  width: 1126px;
+  width: 100%;
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
-  border-inline: 1px solid var(--border);
   min-height: 100svh;
   display: flex;
   flex-direction: column;

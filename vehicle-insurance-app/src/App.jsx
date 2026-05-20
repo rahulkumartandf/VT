@@ -325,6 +325,7 @@ export default function LocalDataStoreApp() {
       ) : showAdminView ? (
         <AdminDashboard
           customers={customers}
+          onBack={() => setShowAdminView(false)}
           onLogout={() => {
             setIsAdminLoggedIn(false);
             setShowAdminView(false);
